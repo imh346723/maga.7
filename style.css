@@ -1,0 +1,101 @@
+body {
+    font-family: sans-serif;
+}
+
+header{
+    background-image: linear-gradient(to right,lightblue,white,lightblue);
+   padding: 40px 0 40px 20px;
+}
+
+.link-header{
+    text-decoration: none;
+    background-color: #E0FFFF;
+    padding: 10px;
+    font-size: 24px;
+    border-radius: 15px;
+    color: black;
+}
+
+.link-header:hover{
+    background-image: linear-gradient(white,lightblue);
+    box-shadow: 0 5px 0 navy, 0 10px 5px 0 rgb(47, 94, 78);
+    transition: all 0.5s linear;
+}
+
+h1{
+    text-align: center;
+    color: #FF7400;
+    font-size: 76px;
+    text-shadow: 0 20px 10px #FFB273;
+}
+
+ul{
+    font-size: 24px;
+    margin-left: 60px;
+    margin-top: 50px;
+}
+
+li{
+    margin-bottom: 20px;
+    
+}
+
+li:hover{
+    background-color: orange;
+    padding: 10px;
+    font-size: 24px;
+    border-radius: 15px;
+    color: black;
+    width: 500px;
+    height: 46px;
+    transition: all 0.5s linear;
+}
+
+p{
+  font-size: 24px;
+  margin-left: 60px;  
+}
+
+.text-big{
+    font-size: 48px;
+    margin-left: 60px
+}
+
+p:hover{
+    background-color: orange;
+    transition: all 0.3s linear;
+}
+
+
+nav{
+   display: flex;
+   justify-content: center; 
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 20px;
+    color: blueviolet;
+    margin: 30px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: lightblue;
+}
+
+nav a:hover{
+    background-image: linear-gradient(white,lightblue);
+    box-shadow: 0 10px 5px 0 navy,0 20px 5px 0 mediumaquamarine;
+    transition: all 0.5s linear;
+}
+
+ol{
+    font-size: 24px;
+    margin-left: 60px;
+}
+
+h2{
+    color: #006363;
+    font-size: 64px;
+    margin-left: 60px;
+}
+
